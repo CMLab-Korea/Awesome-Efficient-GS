@@ -44,6 +44,7 @@ This repository provides a curated collection of papers, benchmarks, and resourc
 
 ## 📣 News
 
+- 📌 2026.12.08: NeurIPS 2026, WACV 2027, BMVC 2026, IEEE ICIP 2026, ACM MM 2026, SIGGRAPH 2026, SIGGRAPH Asia 2026, and TPAMI papers updated.
 - 📌 2026.09.11: AAAI 2026 and ECCV 2026 papers updated.
 - 📌 2026.07.09: ICML 2026 papers updated.
 - 📌 2026.04.10: CVPR 2026 papers updated.
@@ -284,11 +285,11 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
 </tr>
 <tr>
   <td align="left">
-    <a href="https://arxiv.org/abs/2603.21933">
+    <a href="https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00089.html">
       Camera-Agnostic Pruning of 3D Gaussian Splats via Descriptor-Based Beta Evidence
     </a>
   </td>
-  <td align="center">arXiv</td>
+  <td align="center">BMVC</td>
   <td align="center">2026</td>
 <td align="center">Significance Score-based</td>
 </tr>
@@ -463,6 +464,86 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">2026</td>
 <td align="center">Gradient-based</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/150094">
+      ACD-GS: Asymmetric Curvature-aware Densification for 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+<td align="center">Gradient-based</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/154669">
+      Provable Pruning for Efficient 3D Gaussian Splatting via Coresets
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+<td align="center">Significance Score-based</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/155773">
+      Split Then Select: Moment-Preserving Density Control for Generalized Primitive Splatting
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+<td align="center">Gradient-based</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00758.html">
+      LinearMask-GS: Stable-Mask Importance Pruning for Compact 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">BMVC</td>
+  <td align="center">2026</td>
+<td align="center">Learnable mask-based</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11630029">
+      Making Fisherwork: Train-Time Compression for 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+<td align="center">Gradient-based</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3835628">
+      LeanGS: Compact 3D Gaussian Splatting with Attention-Weighted Pruning and Factored View-Dependent Color
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
+  <td align="center">2026</td>
+<td align="center">Significance Score-based</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3829340.3842263">
+      Metric-Aware 3DGS Pruning via Differentiable Parameter Editing
+    </a>
+  </td>
+  <td align="center">SIGGRAPH Asia</td>
+  <td align="center">2026</td>
+<td align="center">Gradient-based</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/tpami.2026.3740477">
+      MaskGaussian++: Probabilistic Masks for General 3D Gaussian Representation
+    </a>
+  </td>
+  <td align="center">TPAMI</td>
+  <td align="center">2026</td>
+<td align="center">Learnable mask-based</td>
+</tr>
 </tbody>
 </table>
 
@@ -539,6 +620,15 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
     </a>
   </td>
   <td align="center">ECCV</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/154966">
+      Reinforcement Learning for View-Adaptive Distillation in 3D Gaussian Compression
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
   <td align="center">2026</td>
 </tr>
 </tbody>
@@ -637,6 +727,24 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">CVPR</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/148213">
+      PGMS: Pyramidal Gaussian Mixture Splatting for 3DGS Compression
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3836360">
+      KLT-GS: Just Noticeable Difference Perceptual Prior-Guided Compression for 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -695,6 +803,24 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
     </a>
   </td>
   <td align="center">AAAI</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/155263">
+      Residual-Autoregressive Context for 3D Gaussian Splatting Compression
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3836068">
+      SpeedyGS: Content-Aware 3D Gaussian Splatting Compression via Two-Stage Optimization
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
   <td align="center">2026</td>
 </tr>
 </tbody>
@@ -847,6 +973,33 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">AAAI</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11630450">
+      Towards a Standard for Gaussian Splat Scene Coding with V3C/V-PCC
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11630095">
+      Optimized Three-Component Quaternion Coding of 3D Gaussian Splats in MPEG V-PCC Standard
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11629897">
+      Effective Degree-Wise Scalability of Spherical Harmonic Coefficients for 3D Gaussian Splatting Compression
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -980,6 +1133,15 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">CVPR</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11630193">
+      CA³-GS: Complexity-Aware Adaptive Anchor Allocation for 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -1102,6 +1264,15 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">CVPR</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11630320">
+      Nix And Fix: Targeting 1000× Compression of 3D Gaussian Splatting with Diffusion Models
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -1198,6 +1369,15 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">ICLR</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://arxiv.org/abs/2611.10699">
+      PLS-GS: Probabilistic Lidar Scaffolds for Compact, Surface-Aligned Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">WACV</td>
+  <td align="center">2027</td>
+</tr>
 </tbody>
 </table>
 
@@ -1225,11 +1405,11 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
 <tr>
   <td align="left">
     <a href="https://arxiv.org/abs/2501.13558">
-      GoDe: Gaussians on Demand for Progressive Level of Detail and Scalable Compression
+      GoDe: Gaussians on Demand for Backbone-Agnostic Progressive Compression
     </a>
   </td>
-  <td align="center">arXiv</td>
-  <td align="center">2025</td>
+  <td align="center">WACV</td>
+  <td align="center">2027</td>
 </tr>
 <tr>
   <td align="left">
@@ -1247,6 +1427,51 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
     </a>
   </td>
   <td align="center">CVPR</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/155902">
+      Complexity Aware Continuous Level of Details for Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3835125">
+      Toruk: Spatially Adaptive Large-Scale 3DGS Scene Streaming for Photorealistic Interactive Virtual Walkthrough
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3835544">
+      OC-GS: Object-Centric Representation and Demand Alignment for Immersive 3D Gaussian Streaming
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3835823">
+      BubbleSplat: Forget Swollen LODs with Low-Redundancy, Inflation-Driven 3D Gaussian Streaming
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3799902.3811221">
+      Object-Space Analysis of Local Contrast Sensitivity for Hierarchical Representations of 3D Gaussians
+    </a>
+  </td>
+  <td align="center">SIGGRAPH</td>
   <td align="center">2026</td>
 </tr>
 </tbody>
@@ -1338,6 +1563,51 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">AAAI</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/154162">
+      CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://arxiv.org/abs/2510.01767">
+      LoBE-GS: Load-Balanced and Efficient 3D Gaussian Splatting for Large-Scale Scene Reconstruction
+    </a>
+  </td>
+  <td align="center">WACV</td>
+  <td align="center">2027</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://arxiv.org/abs/2611.08288">
+      Hierarchical Incremental Beta Splatting for Online Reconstruction
+    </a>
+  </td>
+  <td align="center">WACV</td>
+  <td align="center">2027</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3799902.3811212">
+      Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification
+    </a>
+  </td>
+  <td align="center">SIGGRAPH</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3829340.3842316">
+      OceanXL: Large-scale Underwater 3D Gaussian Splatting via Block Partitioning and Adaptive Pruning
+    </a>
+  </td>
+  <td align="center">SIGGRAPH Asia</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -1407,6 +1677,87 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">CVPR</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/155129">
+      PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/152933">
+      Towards Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#heterogs">
+      HeteroGS: Heterogeneous GPU–DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices
+    </a>
+  </td>
+  <td align="center">WACV</td>
+  <td align="center">2027</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11629922">
+      QuadBox: Accelerating 3D Gaussian Splatting with Geometry-Aware Boxes
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3835220">
+      WebSplatter: Efficient and Faithful In-Browser 3D Gaussian Splatting across Devices via WebGPU
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3799902.3811090">
+      SHARP-GS: Scalable High-fidelity Accelerated Rendering Pipeline for Ultra-high Resolution 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">SIGGRAPH</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3799902.3811198">
+      Mobile3DGS³: Accelerate Mobile 3DGS Rendering via Gradient-Aware Super-Sampling and Frame Interpolation
+    </a>
+  </td>
+  <td align="center">SIGGRAPH</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3799902.3811217">
+      CoherentRaster: Efficient 3D Gaussian Splatting for Light Field Displays
+    </a>
+  </td>
+  <td align="center">SIGGRAPH</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3811272">
+      Gaussian Point Splatting
+    </a>
+  </td>
+  <td align="center">SIGGRAPH</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -1447,6 +1798,78 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
     </a>
   </td>
   <td align="center">CVPR</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/152132">
+      Anchor3DGS: Feed-Forward 3D Gaussian Splatting with Compact Anchor-Based Representation
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/151528">
+      CodecSplat: Ultra-Compact Latent Coding for Feed-Forward 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://arxiv.org/abs/2611.06258">
+      CrossPressor: Scalable Cross-View Fusion for Feed-Forward 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">WACV</td>
+  <td align="center">2027</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00399.html">
+      LOGAussian: Efficient Local Gathering for Online Feed-forward 3DGS
+    </a>
+  </td>
+  <td align="center">BMVC</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00659.html">
+      Compact Feed-Forward 3D Gaussians via Saliency-Guided Primitive Merging
+    </a>
+  </td>
+  <td align="center">BMVC</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11630293">
+      Compressing Feed-Forward 3D Gaussian Splatting via Feature Sorting
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3829340.3842198">
+      VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">SIGGRAPH Asia</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/tpami.2026.3665771">
+      FreeSplat++: Generalizable 3D Gaussian Splatting for Efficient Indoor Scene Reconstruction
+    </a>
+  </td>
+  <td align="center">TPAMI</td>
   <td align="center">2026</td>
 </tr>
 </tbody>
@@ -1596,6 +2019,15 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">CVPR</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3799902.3811058">
+      CAGS: Color-Adaptive Volumetric Video Streaming with Dynamic 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">SIGGRAPH</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -1665,6 +2097,33 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">AAAI</td>
   <td align="center">2026</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#tac">
+      TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">WACV</td>
+  <td align="center">2027</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11630508">
+      Stream-FCGS: Fast Compression and Streaming for 4D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3835272">
+      PrismGS: Coordinated Training and Compression for Pareto-Optimal 4D Gaussian Streaming
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -1727,11 +2186,11 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
 <tr>
   <td align="left">
     <a href="https://arxiv.org/abs/2603.18402">
-      Inst4DGS: Instance-Decomposed 4D Gaussian Splatting with Multi-Video Label Permutation Learning
+      Inst4DGS: Instance-Decomposed 4D Gaussian Splatting with Multi-Video Label Assignment Learning
     </a>
   </td>
-  <td align="center">arXiv</td>
-  <td align="center">2026</td>
+  <td align="center">WACV</td>
+  <td align="center">2027</td>
 </tr>
 <tr>
   <td align="left">
@@ -1777,6 +2236,42 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
     </a>
   </td>
   <td align="center">AAAI</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/154521">
+      Gaussian Splatting-based Volumetric Video Compression with Sparse 4D Anchors
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/icip61757.2026.11630026">
+      4D Neural Voxel Splatting: Dynamic Scene Rendering with Voxelized Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">IEEE ICIP</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3767308.3836536">
+      ACA-GS: Adaptive-Capacity Anchored Gaussian Splatting for Compact Dynamic Radiance Fields
+    </a>
+  </td>
+  <td align="center">ACM MM</td>
+  <td align="center">2026</td>
+</tr>
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3811306">
+      ATGS: Anchored Temporal Gaussian Splatting for Long Volumetric Video Representation
+    </a>
+  </td>
+  <td align="center">SIGGRAPH</td>
   <td align="center">2026</td>
 </tr>
 </tbody>
@@ -1944,6 +2439,15 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">2026</td>
 </tr>
 
+<tr>
+  <td align="left">
+    <a href="https://neurips.cc/virtual/2026/poster/150139">
+      One Avatar, Any Budget: Robust LoD for Dynamic Gaussian Avatars
+    </a>
+  </td>
+  <td align="center">NeurIPS</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 
@@ -1967,6 +2471,15 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">2026</td>
 </tr>
 
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1109/tpami.2026.3712736">
+      On the Design of Mixture-of-Experts for Dynamic Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">TPAMI</td>
+  <td align="center">2026</td>
+</tr>
 </tbody>
 </table>
 

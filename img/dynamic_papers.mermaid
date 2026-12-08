@@ -8,14 +8,14 @@ graph TB
     %% Parameter Compression subcategories
     C1 --> S1["4.1.1 Gaussian Pruning<br/>8 papers"]
     C1 --> S2["4.1.2 Attribute Pruning<br/>1 paper"]
-    C1 --> S3["4.1.3 Quantization<br/>2 papers"]
-    C1 --> S4["4.1.4 Entropy-based<br/>6 papers"]
+    C1 --> S3["4.1.3 Quantization<br/>3 papers"]
+    C1 --> S4["4.1.4 Entropy-based<br/>9 papers"]
 
     %% Restructuring Compression subcategories
-    C2 --> S5["4.2.1 Anchor-based Representation<br/>11 papers"]
+    C2 --> S5["4.2.1 Anchor-based Representation<br/>15 papers"]
     C2 --> S6["4.2.2 Canonical Deformable Representation<br/>10 papers"]
-    C2 --> S7["4.2.3 LoD Representation<br/>4 papers"]
-    C2 --> S8["4.2.4 Mixture-of-Experts<br/>1 paper"]
+    C2 --> S7["4.2.3 LoD Representation<br/>5 papers"]
+    C2 --> S8["4.2.4 Mixture-of-Experts<br/>2 papers"]
 
     %% 4.1.1 Gaussian Pruning
     S1 --- P1["Temporally Compressed<br/>BMVC 2025"]
@@ -33,48 +33,58 @@ graph TB
     %% 4.1.3 Quantization
     S3 --- P10["Temporally Compressed<br/>BMVC 2025"]
     P10 --- P11["Layered 4D-Rotor GS<br/>CVPR 2026"]
+    P11 --- P12["CAGS<br/>SIGGRAPH 2026"]
 
     %% 4.1.4 Entropy-based
-    S4 --- P12["HiFi4G<br/>CVPR 2024"]
-    P12 --- P13["MEGA<br/>ICCV 2025"]
-    P13 --- P14["Real-time 4DGS<br/>ICLR 2024"]
-    P14 --- P15["TED-4DGS<br/>WACV 2026"]
-    P15 --- P16["Turbo4DGen<br/>ICML 2026"]
-    P16 --- P17["D-FCGS<br/>AAAI 2026"]
+    S4 --- P13["HiFi4G<br/>CVPR 2024"]
+    P13 --- P14["MEGA<br/>ICCV 2025"]
+    P14 --- P15["Real-time 4DGS<br/>ICLR 2024"]
+    P15 --- P16["TED-4DGS<br/>WACV 2026"]
+    P16 --- P17["Turbo4DGen<br/>ICML 2026"]
+    P17 --- P18["D-FCGS<br/>AAAI 2026"]
+    P18 --- P19["TAC-4DGS<br/>WACV 2027"]
+    P19 --- P20["Stream-FCGS<br/>IEEE ICIP 2026"]
+    P20 --- P21["PrismGS<br/>ACM MM 2026"]
 
     %% 4.2.1 Anchor-based Representation
-    S5 --- P18["MoSca<br/>CVPR 2025"]
-    P18 --- P19["Sparse Time-variant<br/>AAAI 2025"]
-    P19 --- P20["MoDec-GS<br/>CVPR 2025"]
-    P20 --- P21["HAIF-GS<br/>NeurIPS 2025"]
-    P21 --- P22["Anchored 4DGS<br/>SIGGRAPH Asia 2025"]
-    P22 --- P23["Inst4DGS<br/>arXiv 2026"]
-    P23 --- P24["Adaptive Anchor<br/>arXiv 2026"]
-    P24 --- P25["ClipGStream<br/>CVPR 2026"]
-    P25 --- P26["From Tokens to Nodes<br/>ICLR 2026"]
-    P26 --- P27["HDGS<br/>AAAI 2026"]
-    P27 --- P28["4D Scaffold GS<br/>AAAI 2026"]
+    S5 --- P22["MoSca<br/>CVPR 2025"]
+    P22 --- P23["Sparse Time-variant<br/>AAAI 2025"]
+    P23 --- P24["MoDec-GS<br/>CVPR 2025"]
+    P24 --- P25["HAIF-GS<br/>NeurIPS 2025"]
+    P25 --- P26["Anchored 4DGS<br/>SIGGRAPH Asia 2025"]
+    P26 --- P27["Inst4DGS<br/>WACV 2027"]
+    P27 --- P28["Adaptive Anchor<br/>arXiv 2026"]
+    P28 --- P29["ClipGStream<br/>CVPR 2026"]
+    P29 --- P30["From Tokens to Nodes<br/>ICLR 2026"]
+    P30 --- P31["HDGS<br/>AAAI 2026"]
+    P31 --- P32["4D Scaffold GS<br/>AAAI 2026"]
+    P32 --- P33["Sparse 4D Anchors<br/>NeurIPS 2026"]
+    S5 --- P34["4D-NVS<br/>IEEE ICIP 2026"]
+    P34 --- P35["ACA-GS<br/>ACM MM 2026"]
+    P35 --- P36["ATGS<br/>SIGGRAPH 2026"]
 
     %% 4.2.2 Canonical Deformable Representation
-    S6 --- P29["Deformable 3DGS<br/>CVPR 2024"]
-    P29 --- P30["4D Gaussian Splatting<br/>CVPR 2024"]
-    P30 --- P31["DeformGS<br/>WAFR 2024"]
-    P31 --- P32["Spacetime Gaussian<br/>CVPR 2024"]
-    P32 --- P33["Fully Explicit Dynamic<br/>NeurIPS 2024"]
-    P33 --- P34["HGS<br/>arXiv 2025"]
-    P34 --- P35["TED-4DGS<br/>WACV 2026"]
-    P35 --- P36["Learning Explicit CMR<br/>CVPR 2026"]
-    P36 --- P37["MoRGS<br/>arXiv 2026"]
-    P37 --- P38["TRiGS<br/>ECCV 2026"]
+    S6 --- P37["Deformable 3DGS<br/>CVPR 2024"]
+    P37 --- P38["4D Gaussian Splatting<br/>CVPR 2024"]
+    P38 --- P39["DeformGS<br/>WAFR 2024"]
+    P39 --- P40["Spacetime Gaussian<br/>CVPR 2024"]
+    P40 --- P41["Fully Explicit Dynamic<br/>NeurIPS 2024"]
+    P41 --- P42["HGS<br/>arXiv 2025"]
+    P42 --- P43["TED-4DGS<br/>WACV 2026"]
+    P43 --- P44["Learning Explicit CMR<br/>CVPR 2026"]
+    P44 --- P45["MoRGS<br/>arXiv 2026"]
+    P45 --- P46["TRiGS<br/>ECCV 2026"]
 
     %% 4.2.3 LoD Representation
-    S7 --- P39["Scale-GS<br/>arXiv 2025"]
-    P39 --- P40["4DGCPro<br/>NeurIPS 2025"]
-    P40 --- P41["SLARM<br/>arXiv 2026"]
-    P41 --- P42["Kinematics-Driven<br/>ICML 2026"]
+    S7 --- P47["Scale-GS<br/>arXiv 2025"]
+    P47 --- P48["4DGCPro<br/>NeurIPS 2025"]
+    P48 --- P49["SLARM<br/>arXiv 2026"]
+    P49 --- P50["Kinematics-Driven<br/>ICML 2026"]
+    P50 --- P51["RobustAvatar<br/>NeurIPS 2026"]
 
     %% 4.2.4 Mixture-of-Experts
-    S8 --- P43["MoE-GS<br/>ICLR 2026"]
+    S8 --- P52["MoE-GS<br/>ICLR 2026"]
+    P52 --- P53["MoE Design (TPAMI)<br/>TPAMI 2026"]
 
     %% Styling
     classDef rootClass fill:#e1f5ff,stroke:#0288d1,stroke-width:3px,color:#000
@@ -87,7 +97,7 @@ graph TB
     class S1,S2,S3,S4,S5,S6,S7,S8 subcategoryClass
     class P1,P2,P3,P4,P5,P6,P7,P8,P9,P10,P11,P12,P13,P14,P15,P16,P17,P18,P19,P20 paperClass
     class P21,P22,P23,P24,P25,P26,P27,P28,P29,P30,P31,P32,P33,P34,P35,P36,P37,P38,P39,P40 paperClass
-    class P41,P42,P43 paperClass
+    class P41,P42,P43,P44,P45,P46,P47,P48,P49,P50,P51,P52,P53 paperClass
 
     %% Link styling for dark mode visibility
     linkStyle default stroke:#666,stroke-width:2px
