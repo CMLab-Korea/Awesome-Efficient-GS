@@ -1985,6 +1985,15 @@ We categorize recent Efficient 3D/4DGS papers by methodology:
   <td align="center">arXiv</td>
   <td align="center">2025</td>
 </tr>
+<tr>
+  <td align="left">
+    <a href="https://arxiv.org/abs/2612.30011">
+      Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering
+    </a>
+  </td>
+  <td align="center">ICLR</td>
+  <td align="center">2027</td>
+</tr>
 
 </tbody>
 </table>
